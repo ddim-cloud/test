@@ -12,7 +12,6 @@ terraform {
     }
   }
 }
-}
 
 # 1. 테스트용 VPC 생성
 resource "aws_vpc" "test_vpc" {
